@@ -2,7 +2,7 @@
   
 ## 💻 Olá! Eu sou Eduardo 💻
  
- Desenvolvedor Backend | Estudante de Programação | Entusiasta de Tecnologia
+ Desenvolvedor Full-Stack | Estudante de Programação | Entusiasta de Tecnologia
  
 </div>
 <p align="center">
